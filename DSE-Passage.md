@@ -4,7 +4,7 @@ Folios that have passed DSE validation/verification:
 
 191v
 
-192r (would pass but two exteriors are indexed to comparetti because they are clearer there)
+192r
 
 *scholia are only partially edited on 192r, no scholia are edited beyond this point*
 
@@ -18,7 +18,7 @@ Folios that have passed DSE validation/verification:
 
 194v
 
-195r (would pass but one exterior is indexed to comparetti because it is clearer there)
+195r 
 
 195v
 
@@ -26,6 +26,6 @@ Folios that have passed DSE validation/verification:
 
 196v
 
-197r (would pass but two exteriors are indexed to comparetti because they are clearer there)
+197r
 
 197v
