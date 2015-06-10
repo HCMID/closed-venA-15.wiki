@@ -19,3 +19,5 @@ Folios that have passed DSE validation/verification:
 195r (would pass but one exterior is indexed to comparetti because it is clearer there)
 
 195v
+
+196r
