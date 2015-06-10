@@ -9,3 +9,5 @@ Folios that have passed DSE validation/verification:
 192v
 
 193r
+
+193v
