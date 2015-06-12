@@ -6,13 +6,11 @@ Folios that have passed DSE validation/verification:
 
 192r
 
-*scholia are only partially edited on 192r, no scholia are edited beyond this point*
-
 192v
 
 193r
 
-193v
+193v *scholia editing in progress*
 
 194r
 
