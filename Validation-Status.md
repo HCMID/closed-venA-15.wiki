@@ -12,4 +12,4 @@
 
 194r - DSE 100%; Validation: just a few byzorthos
 
-194v - DSE 100%; Validation: Still validating
+194v - DSE 100%; Validation: Byzorthos
