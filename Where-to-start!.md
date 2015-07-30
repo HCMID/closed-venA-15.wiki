@@ -1,1 +1,1 @@
-194r all non-main scholia are done, NOT the main
+alllllllll done with the typing, just validation left
