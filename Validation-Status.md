@@ -8,8 +8,8 @@
 
 193r - DSE 100%; Validation: Awaiting Byzortho & 1 LexMapping
 
-193v - DSE 100%; Validation: just a few byzorthos
+193v - DSE 100%; Validation: Awaiting utils issue (parsing a deleted letter within a word)
 
-194r - DSE 100%; Validation: just a few byzorthos
+194r - DSE 100%; Validation: 100%
 
-194v - DSE 100%; Validation: Byzorthos
+194v - DSE 100%; Validation: 100%
